@@ -1,0 +1,195 @@
+.hero .swiper .swiper-slide img {
+  width: 100%;
+}
+.hero .swiper .swiper-pagination {
+  left: 10px;
+  right: auto;
+  text-align: left;
+}
+.hero .swiper .swiper-pagination .swiper-pagination-bullet {
+  background-color: var(--primary-color);
+  opacity: 0.6;
+  padding: 0.5rem;
+  margin: 0.5rem;
+}
+.hero .swiper .swiper-pagination .swiper-pagination-bullet-active {
+  background-color: var(--third-color);
+  opacity: 1;
+}
+.hero .swiper .swiper-button-next,
+.hero .swiper .swiper-button-prev {
+  color: var(--primary-color);
+  background-color: rgba(var(--third-color-rgb), 0.5);
+  border-radius: 50%;
+  width: 4rem;
+  height: 4rem;
+  transition: background-color 0.3s;
+  z-index: 999;
+}
+.hero .swiper .swiper-button-next svg,
+.hero .swiper .swiper-button-prev svg {
+  width: 2rem;
+  height: 2rem;
+}
+.hero .swiper .swiper-button-next:hover,
+.hero .swiper .swiper-button-prev:hover {
+  background-color: rgba(var(--third-color-rgb), 0.75);
+}
+.hero .textHero {
+  position: absolute;
+  width: 40%;
+  aspect-ratio: 1/1;
+  z-index: 99;
+  bottom: 0px;
+  right: 5rem;
+}
+.hero .textHero .heart {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: rgba(var(--dark-color-rgb), 0.75);
+  animation: heartShake 5s cubic-bezier(0.36, 0.07, 0.19, 0.97) infinite;
+  /* mask heart */
+ 
+}
+.hero .textHero .heart .text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 99;
+  width: 90%;
+}
+.hero .textHero .heart .text h1 {
+  font-size: 3rem;
+  font-family: var(--font-wed2);
+}
+.hero .textHero .heart .text h1 img {
+  height: 3rem;
+}
+.hero .textHero .heart .text h2 {
+  font-family: var(--font-wed);
+  font-size: 1.3rem;
+}
+.hero .textHero .heart .text p {
+  font-size: 1.1rem;
+  line-height: 4rem;
+}
+.hero .textHero .heart .text p .lSpace {
+  position: relative;
+}
+.hero .textHero .heart .text p .lSpace::before {
+  font-family: "bootstrap-icons";
+  content: "\f3e7";
+  position: absolute;
+  color: var(--third-color);
+  top: -3rem;
+  transform: translateX(-50%);
+  left: 50%;
+}
+.hero .textHeroM h1 {
+  font-size: 3rem;
+  font-family: var(--font-wed2);
+}
+.hero .textHeroM h1 img {
+  height: 3rem;
+}
+.hero .textHeroM h2 {
+  font-family: var(--font-wed);
+  font-size: 1.3rem;
+}
+.hero .textHeroM p {
+  font-size: 1.1rem;
+  line-height: 4rem;
+}
+.hero .textHeroM p .lSpace {
+  position: relative;
+}
+.hero .textHeroM p .lSpace::before {
+  font-family: "bootstrap-icons";
+  content: "\f3e7";
+  position: absolute;
+  color: var(--secondary-color);
+  top: -3rem;
+  transform: translateX(-50%);
+  left: 50%;
+}
+@media (min-width: 768px) {
+  .hero .textHeroM h1 {
+    font-size: 4rem;
+  }
+  .hero .textHeroM h1 img {
+    height: 4rem;
+  }
+  .hero .textHeroM h2 {
+    font-size: 1.1rem;
+  }
+  .hero .textHeroM p {
+    font-size: 1.1rem;
+  }
+}
+@media (min-width: 1200px) {
+  .hero .textHero .heart .text h1 {
+    font-size: 4rem;
+    font-family: var(--font-wed2);
+  }
+  .hero .textHero .heart .text h1 img {
+    height: 4rem;
+  }
+  .hero .textHero .heart .text h2 {
+    font-family: var(--font-wed);
+    font-size: 1.6rem;
+  }
+  .hero .textHero .heart .text p {
+    font-size: 1.2rem;
+    line-height: 4rem;
+  }
+}
+@media (min-width: 1400px) {
+  .hero .textHero .heart .text h1 {
+    font-size: 5rem;
+    font-family: var(--font-wed2);
+  }
+  .hero .textHero .heart .text h1 img {
+    height: 5rem;
+  }
+  .hero .textHero .heart .text h2 {
+    font-family: var(--font-wed);
+    font-size: 1.8rem;
+  }
+  .hero .textHero .heart .text p {
+    font-size: 1.3rem;
+    line-height: 4rem;
+  }
+}
+
+@keyframes heartShake {
+  0% {
+    transform: rotate(15deg) translateX(0) rotate(0deg);
+  }
+  8% {
+    transform: rotate(15deg) translateX(-8px) rotate(-1.6deg);
+  }
+  18% {
+    transform: rotate(15deg) translateX(6px) rotate(1.2deg);
+  }
+  28% {
+    transform: rotate(15deg) translateX(-5px) rotate(-1deg);
+  }
+  38% {
+    transform: rotate(15deg) translateX(4px) rotate(0.8deg);
+  }
+  50% {
+    transform: rotate(15deg) translateX(-3px) rotate(-0.6deg);
+  }
+  62% {
+    transform: rotate(15deg) translateX(2px) rotate(0.4deg);
+  }
+  78% {
+    transform: rotate(15deg) translateX(-1px) rotate(-0.2deg);
+  }
+  100% {
+    transform: rotate(15deg) translateX(0) rotate(0deg);
+  }
+}/*# sourceMappingURL=style4.css.map */

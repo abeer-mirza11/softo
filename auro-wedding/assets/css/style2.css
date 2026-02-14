@@ -1,0 +1,7 @@
+.hero {
+  background-color: var(--dark-color);
+  background-image: none;
+}
+.hero .mid .bg {
+  background-color: var(--primary-color);
+}/*# sourceMappingURL=style2.css.map */
